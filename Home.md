@@ -1,1 +1,4 @@
-Welcome to the psi_basic_pro wiki!
+# 役割分担
+- 山田: 
+- 米倉: 
+- 杉浦: 
