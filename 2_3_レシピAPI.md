@@ -1,12 +1,12 @@
-# 入出力
-## 入力
+## 入出力
+### 入力
 - 材料
 
 |Name|type|description|
 |---|---|---|
 |ingr|array of string|材料|
 
-## 出力
+### 出力
 - json
 
 |Name|type|description|
@@ -41,3 +41,15 @@
     ]
 }
 ```
+
+##DB構成
+レシピテーブル
+|id(レシピ)|title|img|
+|---|---|---|
+|1|にんじんにんじん|http://hogehoge.com|
+
+食材テーブル
+|id(食材)|id(レシピ)|name|quantity|
+|---|---|---|---|
+|1|1|にんじん|1本|
+|2|1|塩|大さじ1|
