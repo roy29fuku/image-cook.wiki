@@ -1,5 +1,5 @@
 # 接続情報
-- 本番サーバ: [recipe.roy29fuku.com](recipe.roy29fuku.com)
+- 本番サーバ: [recipe.roy29fuku.com](http://recipe.roy29fuku.com)
 
 # 概要
 - 食材の画像をアップロードすると食材を認識する
