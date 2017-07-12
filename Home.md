@@ -1,5 +1,11 @@
 # 接続情報
-- 本番サーバ: [recipe.roy29fuku.com](http://recipe.roy29fuku.com)
+## 本番環境
+- レシピサーバ: [recipe.roy29fuku.com](http://recipe.roy29fuku.com)
+- 画像解析サーバ: [food.roy29fuku.com](http://food.roy29fuku.com)
+## 仮想環境 
+- レシピサーバ: [vrecipe.roy29fuku.com](http://vrecipe.roy29fuku.com)
+- 画像解析サーバ: [vfood.roy29fuku.com](http://vfood.roy29fuku.com)
+
 
 # 概要
 - 食材の画像をアップロードすると食材を認識する
